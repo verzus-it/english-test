@@ -2,11 +2,11 @@
   "greeting": {
     "title": {
       "firstTime": "Urob si test a získaj darček",
-      "common1": "Absolvuj náš test a zistíš, ktorá úroveň kurzu “AMAenglish” оd ",
+      "common1": "Absolvuj náš test a zistíš, ktorá úroveň kurzu “AMAenglish” od ",
       "common2": " ti viac vyhovuje"
     },
     "description": {
-      "firstTime1": "Zisti, ktorá úroveň kurzu “AMAenglish” оd ",
+      "firstTime1": "Zisti, ktorá úroveň kurzu “AMAenglish” od ",
       "firstTime2": " ti viac vyhovuje . Odpovedz na otázky, z  ktorých každá má len jednu správnu odpoveď. Na dokončenie testu treba odpovedať aspoň na jednu otázku",
       "common": "Odpovedz na otázky, z ktorých každá má len jednu správnu odpoveď. Na dokončenie testu musíš odpovedať aspoň na jednu otázku"
     },

@@ -10,7 +10,7 @@
     },
     "inputPlaceholders": {
       "name": "Meno a priezvisko",
-      "tel": "Теlefón",
+      "tel": "Telefón",
       "email": "E-mail"
     },
     "errors": {
@@ -34,8 +34,8 @@
     "back": "Naspäť",
     "next": "Ďalej",
     "done": "Ukončiť",
-    "submit": "Оdoslať",
-    "ok": "Ок",
+    "submit": "Odoslať",
+    "ok": "OK",
     "repeat": "Opakovať",
     "download": "Stiahnuť výsledky",
     "loading": "Sťahovanie výsledkov..."
@@ -46,8 +46,8 @@
     "score": "Celkové skóre"
   },
   "error": {
-    "title": "Unable to send results",
-    "textRepeat": "Please try again",
-    "textTech": "Contact technical support"
+    "title": "Výsledky sa nepodarilo odoslať",
+    "textRepeat": "Skúste to znova",
+    "textTech": "Obráťte sa na technickú podporu"
   }
 }
